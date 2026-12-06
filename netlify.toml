@@ -1,0 +1,4 @@
+# Static HTML/CSS/JS site with no build step: the files in site/ are published as-is.
+[build]
+  publish = "site"
+  command = ""
